@@ -1,0 +1,39 @@
+{
+  "age_medians": {
+    "1|female": 35.0,
+    "1|male": 40.0,
+    "2|female": 28.0,
+    "2|male": 30.0,
+    "3|female": 21.5,
+    "3|male": 25.0
+  },
+  "fare_medians": {
+    "1": 60.287499999999994,
+    "2": 14.25,
+    "3": 8.05
+  },
+  "embarked_mode": "S",
+  "age_overall_median": 28.0,
+  "sex_categories": [
+    "male",
+    "female"
+  ],
+  "embarked_categories": [
+    "C",
+    "Q",
+    "S"
+  ],
+  "feature_cols": [
+    "Pclass",
+    "Sex_Encoded",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Family_Size",
+    "Is_Alone",
+    "Embarked_Q",
+    "Embarked_S"
+  ],
+  "working_threshold": 0.395
+}

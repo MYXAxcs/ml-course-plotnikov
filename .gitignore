@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Среда и секреты
+.env
+.env.*
+*.log
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Исходные материалы курса не входят в репозиторий
+/Informatsionnoe_pismo_studentam_ZFO.pdf
+/ПКТб-23-1*/
