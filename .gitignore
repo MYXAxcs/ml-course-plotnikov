@@ -25,3 +25,6 @@ desktop.ini
 # Исходные материалы курса не входят в репозиторий
 /Informatsionnoe_pismo_studentam_ZFO.pdf
 /ПКТб-23-1*/
+
+# Локальный лог сессии
+session.jsonl

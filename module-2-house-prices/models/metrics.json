@@ -1,0 +1,167 @@
+{
+  "linear_regression": {
+    "rmse_log": 0.12633921670718679,
+    "mae_log": 0.08368972613096487,
+    "r2_log": 0.9053152720948392,
+    "rmse_real": 20529.09904994422,
+    "mae_real": 14056.444365841971,
+    "r2_real": 0.9237029852386535,
+    "cv_rmse_log_mean": 0.1267801706677585,
+    "cv_rmse_log_std": 0.010203825303726054,
+    "train_time_sec": 0.03535120000015013,
+    "tuning_time_sec": 0.0,
+    "best_params": {},
+    "n_features": 259,
+    "n_features_selected": 257,
+    "n_features_dropped": 2
+  },
+  "ridge": {
+    "rmse_log": 0.12606634351158522,
+    "mae_log": 0.08169603433660005,
+    "r2_log": 0.9057238391742906,
+    "rmse_real": 20608.028504108508,
+    "mae_real": 14056.441081690144,
+    "r2_real": 0.9231151700166036,
+    "cv_rmse_log_mean": 0.11336262706038754,
+    "cv_rmse_log_std": 0.010202420603068687,
+    "train_time_sec": 0.007461599999714963,
+    "tuning_time_sec": 3.7526851999996325,
+    "best_params": {
+      "alpha": 316.22776601683796
+    },
+    "n_features": 259,
+    "n_features_selected": 257,
+    "n_features_dropped": 2
+  },
+  "lasso": {
+    "rmse_log": 0.11713272593369123,
+    "mae_log": 0.07580239139678772,
+    "r2_log": 0.9186120562430617,
+    "rmse_real": 18175.306658447484,
+    "mae_real": 12852.352107940787,
+    "r2_real": 0.9401958585762695,
+    "cv_rmse_log_mean": 0.11070705868262998,
+    "cv_rmse_log_std": 0.00982535058265087,
+    "train_time_sec": 0.02466390000017782,
+    "tuning_time_sec": 1.0032145999998647,
+    "best_params": {
+      "alpha": 0.004344412298729368
+    },
+    "n_features": 259,
+    "n_features_selected": 79,
+    "n_features_dropped": 180
+  },
+  "elasticnet": {
+    "rmse_log": 0.11697710987091496,
+    "mae_log": 0.07569884516800102,
+    "r2_log": 0.9188281676342109,
+    "rmse_real": 18134.862204997677,
+    "mae_real": 12838.79163608105,
+    "r2_real": 0.9404617198034925,
+    "cv_rmse_log_mean": 0.11087238399272599,
+    "cv_rmse_log_std": 0.009812628079895068,
+    "train_time_sec": 0.030126599999675818,
+    "tuning_time_sec": 146.4008445999998,
+    "best_params": {
+      "alpha": 0.007305271542664456,
+      "l1_ratio": 0.6
+    },
+    "n_features": 259,
+    "n_features_selected": 80,
+    "n_features_dropped": 179
+  },
+  "random_forest": {
+    "rmse_log": 0.1369743263559802,
+    "mae_log": 0.08942828426633231,
+    "r2_log": 0.8887033936620011,
+    "rmse_real": 21494.496210777266,
+    "mae_real": 14988.384516363903,
+    "r2_real": 0.9163584048637886,
+    "cv_rmse_log_mean": 0.12932565126113205,
+    "cv_rmse_log_std": 0.011553947043531713,
+    "train_time_sec": 0.6785793999997622,
+    "tuning_time_sec": 0.0,
+    "best_params": {
+      "n_estimators": 300,
+      "max_depth": 12,
+      "min_samples_leaf": 2,
+      "max_features": 0.3
+    },
+    "n_features": 259,
+    "n_features_selected": null,
+    "n_features_dropped": null
+  },
+  "gradient_boosting": {
+    "rmse_log": 0.11955622223756965,
+    "mae_log": 0.0820042646757365,
+    "r2_log": 0.9152093542385938,
+    "rmse_real": 19438.52134782734,
+    "mae_real": 14166.076969510535,
+    "r2_real": 0.9315939966489291,
+    "cv_rmse_log_mean": 0.11641383273681698,
+    "cv_rmse_log_std": 0.012026035663404325,
+    "train_time_sec": 4.771799699999974,
+    "tuning_time_sec": 0.0,
+    "best_params": {
+      "n_estimators": 600,
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "subsample": 0.8
+    },
+    "n_features": 259,
+    "n_features_selected": null,
+    "n_features_dropped": null
+  },
+  "stacking": {
+    "rmse_log": 0.11644079779557849,
+    "mae_log": 0.07529177643548529,
+    "r2_log": 0.919570768280285,
+    "rmse_real": 18327.991740066347,
+    "mae_real": 12823.51002206239,
+    "r2_real": 0.9391868462312183,
+    "cv_rmse_log_mean": 0.10984554367296555,
+    "cv_rmse_log_std": 0.010133260247649625,
+    "train_time_sec": 11.638884899999994,
+    "tuning_time_sec": 0.0,
+    "best_params": {
+      "base_models": [
+        "Ridge",
+        "Lasso",
+        "Gradient Boosting"
+      ],
+      "final_estimator": "Ridge",
+      "cv_folds": 5
+    },
+    "n_features": 259,
+    "n_features_selected": null,
+    "n_features_dropped": null
+  },
+  "selected_model": "ElasticNet",
+  "best_by_log_rmse": "Stacking",
+  "insights": {
+    "corr_overall_qual": 0.7909816005838054,
+    "corr_gr_liv_area": 0.708624477612652,
+    "median_price": 163000.0,
+    "median_price_per_sqft": 120.09903146697134,
+    "median_qual_5": 133000.0,
+    "median_qual_9": 345000.0,
+    "pool_premium_pct": 44.260282381829356,
+    "garage_premium_pct": 67.5,
+    "new_house_premium_pct": 52.53228840125392,
+    "top_neighborhood": "NridgHt",
+    "top_neighborhood_median": 315000.0
+  },
+  "meta": {
+    "student": "Плотников Никита Васильевич",
+    "group": "АСОиУБз-23-2 (ЗФО)",
+    "date": "2026-12-09",
+    "dataset": "House Prices",
+    "target": "log1p(SalePrice)",
+    "n_train": 1166,
+    "n_test": 292,
+    "n_features": 259,
+    "random_state": 42,
+    "primary_metric": "rmse_log",
+    "selected_model": "ElasticNet"
+  }
+}
