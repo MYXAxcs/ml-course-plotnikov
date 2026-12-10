@@ -14,7 +14,7 @@
 |---|--------|------|--------|--------|
 | 1 | `module-1-titanic` | EDA + бинарная классификация | Готово | [Открыть](./module-1-titanic/) |
 | 2 | `module-2-house-prices` | Предобработка + регрессия | Готово | [Открыть](./module-2-house-prices/) |
-| 3 | `module-3-churn` | Ансамблевые методы | Ожидается | — |
+| 3 | `module-3-churn` | Ансамблевые методы | Готово | [Открыть](./module-3-churn/) |
 
 ## Сводная таблица результатов
 
@@ -22,7 +22,7 @@
 |--------|---------------|------------------|------------|
 | 1 | Logistic Regression | ROC-AUC = **0.8487** | 2026-12-08 |
 | 2 | ElasticNet | R² (log) = **0.9188**, RMSE = $18,135 | 2026-12-09 |
-| 3 | — | — | — |
+| 3 | LightGBM (Optuna) | ROC-AUC = **0.8481**, F1 = 0.6367 | 2026-12-10 |
 
 ## Что лежит внутри модулей
 
@@ -42,13 +42,21 @@ module-2-house-prices/
 ├── data/                 # train.csv, test.csv, описание, submission
 ├── models/               # 7 моделей, scaler, JSON-метаданные
 └── examples/             # EDA, остатки, коэффициенты, сравнение моделей
+
+module-3-churn/
+├── notebook.ipynb        # отчёт из 14 разделов + Optuna и SHAP
+├── README.md             # краткое описание и метрики
+├── requirements.txt      # зависимости Python
+├── data/                 # telco_churn.csv и описание
+├── models/               # 5 моделей, кодировщики, метрики, Optuna trials
+└── examples/             # EDA, ROC, Optuna, SHAP
 ```
 
 ## Воспроизведение
 
 ```bash
 git clone https://github.com/MYXAxcs/ml-course-plotnikov.git
-cd ml-course-plotnikov/module-2-house-prices
+cd ml-course-plotnikov/module-3-churn
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -56,8 +64,8 @@ jupyter notebook notebook.ipynb
 ```
 
 Ноутбук использует только относительные пути и рассчитан на запуск
-из папки `module-2-house-prices/`. Для модуля 1 достаточно заменить
-путь на `module-1-titanic/`.
+из папки `module-3-churn/`. Для других модулей достаточно заменить
+путь на `module-1-titanic/` или `module-2-house-prices/`.
 
 ## Быстрые ссылки
 
@@ -65,4 +73,6 @@ jupyter notebook notebook.ipynb
 - [Метрики модуля 1](./module-1-titanic/models/metrics.json)
 - [Ноутбук модуля 2](./module-2-house-prices/notebook.ipynb)
 - [Метрики модуля 2](./module-2-house-prices/models/metrics.json)
-- [Описание House Prices](./module-2-house-prices/data/house_prices_info.md)
+- [Ноутбук модуля 3](./module-3-churn/notebook.ipynb)
+- [Метрики модуля 3](./module-3-churn/models/metrics.json)
+- [Описание Customer Churn](./module-3-churn/data/churn_info.md)

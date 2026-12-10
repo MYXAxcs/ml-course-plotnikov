@@ -1,0 +1,125 @@
+{
+  "random_forest": {
+    "accuracy": 0.7743080198722498,
+    "precision": 0.5562248995983936,
+    "recall": 0.7406417112299465,
+    "f1": 0.6353211009174312,
+    "roc_auc": 0.8417241468392364,
+    "cv_roc_auc_mean": 0.841526038491635,
+    "cv_roc_auc_std": 0.011259755167410587,
+    "train_time_sec": 2.3502504999923985
+  },
+  "xgboost": {
+    "accuracy": 0.772888573456352,
+    "precision": 0.5546558704453441,
+    "recall": 0.732620320855615,
+    "f1": 0.631336405529954,
+    "roc_auc": 0.8422033635588623,
+    "cv_roc_auc_mean": 0.8410735071102445,
+    "cv_roc_auc_std": 0.01030880912854093,
+    "train_time_sec": 0.6567549999890616
+  },
+  "lightgbm": {
+    "accuracy": 0.752306600425834,
+    "precision": 0.5225225225225225,
+    "recall": 0.7754010695187166,
+    "f1": 0.6243272335844995,
+    "roc_auc": 0.8400036167299595,
+    "cv_roc_auc_mean": 0.8380292320418565,
+    "cv_roc_auc_std": 0.009214678685520398,
+    "train_time_sec": 0.5746902999962913
+  },
+  "catboost": {
+    "accuracy": 0.7672107877927609,
+    "precision": 0.5430711610486891,
+    "recall": 0.7754010695187166,
+    "f1": 0.6387665198237885,
+    "roc_auc": 0.8437107649383865,
+    "cv_roc_auc_mean": 0.8389812954099453,
+    "cv_roc_auc_std": 0.007277936272973858,
+    "train_time_sec": 3.2503824999876088
+  },
+  "logistic_regression": {
+    "accuracy": 0.7395315826827538,
+    "precision": 0.5058626465661642,
+    "recall": 0.8074866310160428,
+    "f1": 0.6220391349124614,
+    "roc_auc": 0.8488361879666227,
+    "cv_roc_auc_mean": 0.8498014516256369,
+    "cv_roc_auc_std": 0.011930490894576989,
+    "train_time_sec": 0.05702439999731723
+  },
+  "lightgbm_optuna": {
+    "accuracy": 0.7508871540099361,
+    "precision": 0.5197255574614065,
+    "recall": 0.8101604278074866,
+    "f1": 0.6332288401253918,
+    "roc_auc": 0.8480818414322251,
+    "cv_roc_auc_mean": 0.8490256798452203,
+    "train_time_sec": 0.31772239999554586,
+    "best_params": {
+      "n_estimators": 600,
+      "num_leaves": 41,
+      "max_depth": 3,
+      "learning_rate": 0.04702115628087815,
+      "subsample": 0.5852620618436457,
+      "colsample_bytree": 0.43903095579116774,
+      "min_child_samples": 77,
+      "reg_alpha": 13.14753610441932,
+      "reg_lambda": 1.9290282632663192
+    }
+  },
+  "operational_lightgbm_optuna": {
+    "threshold": 0.59,
+    "accuracy": 0.7764371894960965,
+    "precision": 0.5598377281947262,
+    "recall": 0.7379679144385026,
+    "f1": 0.6366782006920415,
+    "roc_auc": 0.8480818414322251
+  },
+  "optuna": {
+    "n_trials": 50,
+    "best_cv_roc_auc": 0.8490256798452203,
+    "optimization_time_sec": 97.86952950000705,
+    "best_params": {
+      "n_estimators": 600,
+      "num_leaves": 41,
+      "max_depth": 3,
+      "learning_rate": 0.04702115628087815,
+      "subsample": 0.5852620618436457,
+      "colsample_bytree": 0.43903095579116774,
+      "min_child_samples": 77,
+      "reg_alpha": 13.14753610441932,
+      "reg_lambda": 1.9290282632663192
+    }
+  },
+  "insights": {
+    "churn_rate": 0.2653698707936959,
+    "contract_mtm_churn": 0.4270967741935484,
+    "contract_two_year_churn": 0.02831858407079646,
+    "fiber_churn": 0.4189276485788114,
+    "dsl_churn": 0.1895910780669145,
+    "support_no_churn": 0.4163547365390153,
+    "support_yes_churn": 0.15166340508806261,
+    "electronic_check_churn": 0.4528541226215645,
+    "new_client_churn": 0.5293720459149224,
+    "loyal_client_churn": 0.09513175524787852,
+    "median_monthly_churn": 79.65,
+    "median_monthly_stay": 64.42500000000001,
+    "top_feature": "tenure"
+  },
+  "selected_model": "LightGBM (Optuna)",
+  "meta": {
+    "student": "Плотников Никита Васильевич",
+    "group": "АСОиУБз-23-2 (ЗФО)",
+    "date": "2026-12-10",
+    "dataset": "Telco Customer Churn",
+    "target": "Churn (Yes=1)",
+    "n_train": 5634,
+    "n_test": 1409,
+    "n_features": 45,
+    "random_state": 42,
+    "primary_metric": "roc_auc",
+    "selected_model": "LightGBM (Optuna)"
+  }
+}

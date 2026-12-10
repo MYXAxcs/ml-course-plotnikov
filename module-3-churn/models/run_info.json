@@ -1,0 +1,19 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "scikit_learn": "1.9.1",
+  "xgboost": "3.2.0",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "optuna": "5.1.0",
+  "shap": "0.51.0",
+  "random_state": 42,
+  "split": {
+    "test_size": 0.2,
+    "stratify": "Churn",
+    "random_state": 42
+  },
+  "optuna_trials": 50
+}
